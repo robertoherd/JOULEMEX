@@ -1,0 +1,1 @@
+console.log("JOULEMEX - Página cargada correctamente");
